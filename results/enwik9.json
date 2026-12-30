@@ -1,0 +1,101 @@
+[
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "lz4 -12",
+  "bytes": 372443347,
+  "compress_cpu_s": 41.52,
+  "decompress_cpu_s": 0.56,
+  "peak_memory": 119521280,
+  "elapsed_s": 4.8,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "gzip -9",
+  "bytes": 322789249,
+  "compress_cpu_s": 24.02,
+  "decompress_cpu_s": 1.11,
+  "peak_memory": 2031616,
+  "elapsed_s": 25.4,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "bzip2 -9",
+  "bytes": 253977891,
+  "compress_cpu_s": 41.62,
+  "decompress_cpu_s": 16.85,
+  "peak_memory": 7995392,
+  "elapsed_s": 59.0,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "brotli -q 11",
+  "bytes": 223345663,
+  "compress_cpu_s": 1281.14,
+  "decompress_cpu_s": 1.6,
+  "peak_memory": 263454720,
+  "elapsed_s": 1289.7,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "zstd -22",
+  "bytes": 211517396,
+  "compress_cpu_s": 754.85,
+  "decompress_cpu_s": 1.0,
+  "peak_memory": 2370699264,
+  "elapsed_s": 396.0,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "xz -9e",
+  "bytes": 211776220,
+  "compress_cpu_s": 577.88,
+  "decompress_cpu_s": 6.3,
+  "peak_memory": 706772992,
+  "elapsed_s": 585.7,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "7-Zip PPMd",
+  "bytes": 200350088,
+  "compress_cpu_s": 117.59,
+  "decompress_cpu_s": 125.2,
+  "peak_memory": 273678336,
+  "elapsed_s": 243.3,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "ansatz",
+  "bytes": 150855342,
+  "compress_cpu_s": 1046.67,
+  "decompress_cpu_s": 1117.38,
+  "peak_memory": 5101305856,
+  "elapsed_s": 2185.8,
+  "verified": true
+ },
+ {
+  "file": "enwik9",
+  "original": 1000000000,
+  "tool": "zpaq -m5",
+  "bytes": 168590792,
+  "compress_cpu_s": 1579.3,
+  "decompress_cpu_s": 1667.63,
+  "peak_memory": 1047592960,
+  "elapsed_s": 3284.7,
+  "verified": true
+ }
+]
